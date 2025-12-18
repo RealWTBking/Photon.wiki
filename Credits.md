@@ -12,9 +12,7 @@
 
 ## Mod Development
 
-<ul>
-<li><a href="https://github.com/RealWTBking/photon/blob/main/MODLIST.md">Modlist</a></li>
-</ul>
+The developers of all the mods embedded into Photon are the sole reason this project can exist. For a full list of every included mod and their authors, visit the [Modlist](https://github.com/RealWTBking/photon/blob/main/MODLIST.md).
 
 ## Assets
 
