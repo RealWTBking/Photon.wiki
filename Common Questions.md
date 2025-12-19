@@ -43,9 +43,9 @@ Comparing different optimization modpacks to one another is largely subjective, 
 
 
 ## Is Photon stable/safe to use?
-
+Most of the time, yes! Photon is diligently designed to ensure smooth operation in any environment. Due to the nature of modding in general, however, it's important one maintains good modding practice by taking regular backups of worlds.
 
 ## Can I use Photon for a server environment?
-
+Currently, this is out of the scope of Photon. Despite not being the primary intention, placing Photon into a dedicated server environment will certainly improve performance beyond vanilla. Server-based settings are not regularly tested, so proceed with due diligence.
 
 ## What modloader and/or Minecraft version should I use?
