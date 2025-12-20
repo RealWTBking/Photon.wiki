@@ -12,7 +12,7 @@
         <li><a href="https://github.com/RealWTBking/photon/wiki/common-questions#How-does-Photon-compare-to-other-optimization-modpacks">How does Photon compare to other optimization modpacks?</a></li>
         <li><a href="https://github.com/RealWTBking/photon/wiki/common-questions#Is-Photon-stable-safe-to-use">Is Photon stable/safe to use?</a></li>
         <li><a href="https://github.com/RealWTBking/photon/wiki/common-questions#Can-I-use-Photon-for-a-server-environment">Can I use Photon for a server environment?</a></li>
-        <li><a href="https://github.com/RealWTBking/photon/wiki/common-questions#What-modloader-andor-Minecraft-version-should-I-use?">What modloader and/or Minecraft version should I use?</a></li>
+        <li><a href="https://github.com/RealWTBking/photon/wiki/common-questions#What-modloader-andor-Minecraft-version-should-I-use">What modloader and/or Minecraft version should I use?</a></li>
     </ul>
     <li><a href="https://github.com/RealWTBking/photon/wiki/credits">Credits</a></li>
 </ul>
