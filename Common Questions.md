@@ -49,3 +49,15 @@ Most of the time, yes! Photon is diligently designed to ensure smooth operation 
 Currently, this is out of the scope of Photon. Despite not being the primary intention, placing Photon into a dedicated server environment will certainly improve performance beyond vanilla. Server-based settings are not regularly tested, so proceed with due diligence.
 
 ## What modloader and/or Minecraft version should I use?
+The modloader and MC version you should use is entirely dependent on your objective. However, here are some general recommendations:
+- Fabric + Latest MC Version: Often the best performance and great for vanilla+ modpacks
+- Fabric + 1.21.1: Excellent modern version with exceptional performance and large selection of mods
+- Fabric + 1.20.1: Relatively modern version with exceptional performance and very large selection of mods
+- Forge + 1.20.1: Relatively modern version with exceptional performance and the largest selection of mods
+    - Recommended to consider using [Sinytra Connector](https://modrinth.com/mod/connector) for Fabric mod compatibility
+- Forge + 1.16.5: Relatively older version with decent performance and a moderate selection of mods (useful for some unmaintained mods)
+- Forge + 1.12.2: Older version with great performance and a moderate selection of mods (useful for very large RLCraft style modpacks using CurseForge mods)
+- NeoForge + 1.21.1: Excellent modern version with great performance and a very large selection of mods
+    - Recommended to consider using [Sinytra Connector](https://modrinth.com/mod/connector) for Fabric mod compatibility
+
+***If you have any other issues / questions, feel free to create an issue request here: https://github.com/RealWTBking/photon/issues/new/choose***
