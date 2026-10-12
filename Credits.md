@@ -17,7 +17,7 @@ The developers of all the mods embedded into Photon are the sole reason this pro
 ## Assets
 
 <ul>
-    <li>PhotonMC logo: <a href="https://game-icons.net">game-icons.net</a> (by <a href="https://lorcblog.blogspot.com/">Lorc</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>)</li>
+    <li>Photon Optimization logo: <a href="https://game-icons.net">game-icons.net</a> (by <a href="https://lorcblog.blogspot.com/">Lorc</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>)</li>
     <li>Read the Wiki icon: <a href="https://www.iconfinder.com/icons/8664950/book_education_icon">iconfinder.com</a> (under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
     <li>Bug Report icon: <a href="https://www.iconfinder.com/icons/9104219/warning_danger_attention_caution_alert_icon">iconfinder.com</a> (under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
     <li>Mod List icon: <a href="https://www.iconfinder.com/icons/9040475/list_ul_icon">iconfinder.com</a> (under <a href="https://opensource.org/license/MIT">The MIT License</a>)</li>
